@@ -2,8 +2,8 @@
   "name": "app",
   "version": "0.0.0",
   "scripts": {
-    "pull": "git reset c7848fb790f6322d71d8e8085c763142f9fc3dd5 && git checkout -- . && git pull origin master",
+    "pull": "git reset 6aecdd63c830bfaef53c6547009de5dcae3dc2c6 && git checkout -- . && git pull origin master",
     "push": "git add . && git commit -m 'x' && git push origin master",
-    "push-reset": "git reset c7848fb790f6322d71d8e8085c763142f9fc3dd5 && git add . && git commit -m 'x' && git push origin master -f"
+    "push-reset": "git reset 6aecdd63c830bfaef53c6547009de5dcae3dc2c6 && git add . && git commit -m 'x' && git push origin master -f"
   }
 }
